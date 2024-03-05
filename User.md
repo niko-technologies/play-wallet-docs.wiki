@@ -44,6 +44,11 @@ Response:
 
 Returns user active cards that ready to top up.
 
+Query params:
+| param                 | description         | type          |
+| --------------------- | ------------------- | ------------- |
+| email                 | items to skip       | number        |
+
 Request:
 
 ```http
