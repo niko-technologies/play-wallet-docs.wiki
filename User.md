@@ -78,7 +78,7 @@ Response:
 
 ## Create user
 
-Method creeates user with card. If `requestedAmount` is `0` card will not be top uped.
+Method creates user with card. If `requestedAmount` is `0` card will not be top uped.
 
 | param                 | description                                           | type          |
 | --------------------- | ----------------------------------------------------- | ---------------- |
