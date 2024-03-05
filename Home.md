@@ -12,3 +12,8 @@ Also, you should provide a URL where you will receive webhooks. It can be change
 **Production:** https://open-api-pay.elegro.eu
 
 ## Table of Contents
+
+* [Authorization](Authorization)
+* [Card](Card)
+* [Transactions](Transactions)
+* [User](User)
