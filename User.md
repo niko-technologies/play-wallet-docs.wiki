@@ -108,8 +108,8 @@ Content-type: application/json
 {
   "email": "john.doe@elegro.eu",
   "phone": "+447700900594",
-  "firstName": "John Doe",
-  "lastName": "John Doe",
+  "firstName": "John",
+  "lastName": "Doe",
   "requestedAmount": 100,
   "paymentCurrencyCode": "EUR"
 }
