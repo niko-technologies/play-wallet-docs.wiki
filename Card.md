@@ -1,0 +1,32 @@
+## Top up card
+
+Method top ups card by id
+
+| param                 | description                                           | type             |
+| --------------------- | ----------------------------------------------------- | ---------------- |
+| email                 | user`s email                                          | sting            |
+| amount                | top-up amount                                         | number           |
+
+Request:
+
+```http
+POST /play-wallet/card/top-up/:cardId
+
+Date: {{DATE_IN_MS}}
+X-API-KEY: {{YOUR_PUBLIC_KEY}}
+Authorization: Bearer {{CALCULATED_SIGNATURE}}
+Content-type: application/json
+
+{
+  "email": "john.doe@elegro.eu",
+  "requestedAmount": 100
+}
+```
+
+Response:
+
+```json
+{
+  "message": "Transaction successfully created"
+}
+```
