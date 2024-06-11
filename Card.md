@@ -6,11 +6,12 @@ Method top ups card by id
 | --------------------- | ----------------------------------------------------- | ---------------- |
 | email                 | user`s email                                          | sting            |
 | amount                | top-up amount                                         | number           |
+| cardId                | card ID for top-up                                    | string           |
 
 Request:
 
 ```http
-POST /play-wallet/card/top-up/:cardId
+POST /play-wallet/card/top-up
 
 Date: {{DATE_IN_MS}}
 X-API-KEY: {{YOUR_PUBLIC_KEY}}
@@ -19,7 +20,8 @@ Content-type: application/json
 
 {
   "email": "john.doe@elegro.eu",
-  "requestedAmount": 100
+  "requestedAmount": 100,
+  "cardId": "card-id-in-uuid-format"
 }
 ```
 
