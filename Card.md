@@ -4,7 +4,7 @@ Method top ups card by id
 
 | param                 | description                                           | type             |
 | --------------------- | ----------------------------------------------------- | ---------------- |
-| email                 | user`s email                                          | sting            |
+| email                 | user`s email                                          | string           |
 | amount                | top-up amount                                         | number           |
 | cardId                | card ID for top-up                                    | string           |
 
